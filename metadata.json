@@ -1,0 +1,9 @@
+{
+  "name": "Actus Cleaner MVP",
+  "description": "A comprehensive on-demand cleaning service management platform featuring customer booking, cleaner job management, and admin sales tracking.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
